@@ -10,8 +10,8 @@
     "share": "vp build --watch & vp preview --host 127.0.0.1 --port 4319 --strictPort"
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.3",
-    "solid-js": "^2.0.3"
+    "@solidjs/web": "^2.0.4",
+    "solid-js": "^2.0.4"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
