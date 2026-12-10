@@ -10,8 +10,8 @@
     "share": "vp build --watch & vp preview --host 127.0.0.1 --port 4319 --strictPort"
   },
   "dependencies": {
-    "@solidjs/web": "^2.0.4",
-    "solid-js": "^2.0.4"
+    "@solidjs/web": "^2.0.5",
+    "solid-js": "^2.0.5"
   },
   "devDependencies": {
     "@solidjs/vite-plugin": "^3.0.1",
@@ -19,7 +19,7 @@
     "katex": "^0.19.1",
     "typescript": "^7.0.2",
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001",
-    "vite-plus": "1.8.0"
+    "vite-plus": "1.9.0"
   },
   "overrides": {
     "vite": "npm:@voidzero-dev/vite-plus-core@8.3.8001"
